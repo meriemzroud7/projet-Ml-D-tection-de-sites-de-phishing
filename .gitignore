@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+donnees/
+PhiUSIIL_Phishing_URL_Dataset.csv
+.streamlit/secrets.toml
